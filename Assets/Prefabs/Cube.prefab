@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 9117615475536392306}
   - component: {fileID: 1101323090273561741}
   - component: {fileID: 5094612218978839190}
-  m_Layer: 4
+  m_Layer: 7
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
